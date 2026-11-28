@@ -1,2 +1,4 @@
 # Program-Belanja
-Program dimana pengguna dapat memasukkan barang lalu program akan menghitung total barang beserta diskon jika memenuhi syarat.
+Format:{Barang} {Kuantitas}
+
+Jika harga >= 100.000, diskon 10%
