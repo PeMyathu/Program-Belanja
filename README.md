@@ -1,6 +1,8 @@
 # Program-Belanja
-Format:{Barang} {Kuantitas}
 
-Jika harga >= 100.000, diskon 10%
+### Cara Penggunaan:
+1. Masukkan format pembelian dengan **"{Barang} {Kuantitas}"**
+2. **"End"** untuk mengakhiri sesi belanja dan menampilkan hasil kerja
 
-"End" untuk mengakhiri program dan menjalankan program untuk menghitung total belanjaan dan diskon
+### Ketentuan Diskon:
+* Jika harga >= **100.000**, diskon **10%**
